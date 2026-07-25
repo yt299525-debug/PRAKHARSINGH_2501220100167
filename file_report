@@ -1,0 +1,100 @@
+Project Report
+Submitted By
+Name: PRAKHAR SINGH
+Roll No.: 2501220100167
+Submitted To
+Guide Name: Mr. Raman Gupta
+Department of Computer Science & Engineering
+Shri Ramswaroop Memorial College of Engineering & Management, Lucknow
+Session: 2026–27
+CERTIFICATE
+This is to certify that Mr. PRAKHAR SINGH (Roll No. 2501220100167) has successfully completed the project entitled "Student Management System Using Python and MySQL" under my guidance as a part of the Python Programming course.
+The work carried out by the student is original and has been completed successfully.
+Guide: Mr. Raman Gupta
+ACKNOWLEDGEMENT
+I express my sincere gratitude to my guide Mr. Raman Gupta for his continuous guidance, valuable suggestions, and encouragement throughout the development of this project.
+I also thank the Department of Computer Science & Engineering and my college for providing me with the opportunity and resources required to complete this project successfully.
+Prasuk Jain
+ABSTRACT
+The Student Management System is a console-based application developed using Python and MySQL. The project is designed to simplify the management of student records by providing different modules for handling student information, attendance, marks, fees, and graphical reports.
+The application follows a menu-driven approach where users can easily navigate through different functionalities. Python is used as the programming language while MySQL is used for storing and managing the data efficiently.
+OBJECTIVES
+To develop a student record management system.
+To perform CRUD (Create, Read, Update, Delete) operations.
+To learn database connectivity using Python.
+To implement modular programming.
+To improve practical knowledge of Python and MySQL.
+SOFTWARE REQUIREMENTS
+Python 3.x
+MySQL Server
+MySQL Connector for Python
+PyCharm IDE
+Windows Operating System
+PROJECT STRUCTURE
+1. main.py
+This is the main entry point of the application. It starts the project and redirects users to the main menu.
+2. mainmenu.py
+This module displays the main menu and allows users to navigate between different management modules.
+3. students.py
+This module manages student records. It provides the following functionalities:
+Add Student
+Delete Student
+Search Student
+Update Student Details
+Display All Students
+4. attendance.py
+This module is responsible for maintaining attendance records of students. Users can insert and update attendance details whenever required.
+5. marks.py
+This module stores students' academic marks. It allows users to add, update, search, and display marks.
+6. fees.py
+This module manages fee details of students, including fee submission status and related information.
+7. graphs.py
+This module generates graphical reports to visualize student-related data using Python graph libraries.
+8. blank_table.py
+This file creates the required database tables if they are not already available.
+9. seed_data.sql
+This SQL script creates the database schema and inserts initial sample data required for the application.
+FEATURES
+Student Registration
+Search Student Record
+Update Student Information
+Delete Student Record
+Attendance Management
+Marks Management
+Fee Management
+Graphical Representation of Data
+Menu Driven Interface
+MySQL Database Integration
+DATABASE
+The project uses MySQL as the backend database.
+Database Tables
+Students
+Attendance
+Marks
+Fees
+ADVANTAGES
+Easy to use
+Fast data retrieval
+Reduces manual paperwork
+Secure data storage
+Modular programming approach
+Easy database management
+Simple and user-friendly interface
+FUTURE ENHANCEMENTS
+Login Authentication
+Password Encryption
+GUI using Tkinter
+PDF Report Generation
+Cloud Database Integration
+Web-Based Student Management System
+Email Notification System
+CONCLUSION
+The Student Management System developed using Python and MySQL successfully fulfills the basic requirements of managing student records. The project demonstrates the implementation of Python programming concepts, modular programming, and database connectivity.
+It is an efficient, user-friendly, and scalable application that can be further enhanced with advanced features such as graphical user interfaces, authentication, and cloud-based storage.
+REFERENCES
+Python Official Documentation
+MySQL Official Documentation
+MySQL Connector for Python Documentation
+PyCharm IDE Documentation
+Online Python Tutorials and Learning Resources
+Pro tip: Agar teacher ne 10–15 page report maangi hai, to main isko proper formatting ke saath (cover page, index/table of contents, screenshots, flowchart, ER diagram, modules, output screenshots aur conclusion) complete professional report ki tarah bhi bana sakta hoon.
